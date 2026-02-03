@@ -1,0 +1,6 @@
+duckdb
+pandas
+matplotlib
+seaborn
+numpy
+ipykernel
